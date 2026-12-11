@@ -2,7 +2,7 @@
 
 주소: https://gayall6713-rgb.github.io/worldnetworks_cardsales/
 
-카드매출은 이제 **회계장부 앱 안의 '카드매출' 메뉴**에서 관리합니다. 이 주소는 그 메뉴로 바로 이동합니다.
+카드매출은 이제 **깃허브 회계장부 앱(worldnetworks_ledger)의 '카드매출' 메뉴**에서 관리합니다. 이 주소는 그 메뉴로 바로 이동합니다.
 자료는 회계장부 구글 시트의 '카드매출' 탭에 저장됩니다.
 
 (예전 단독 프로그램은 standalone_backup.html 로 남겨 두었습니다.)
